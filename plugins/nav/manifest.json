@@ -1,0 +1,14 @@
+{
+  "id": "nav",
+  "name": "网页导航",
+  "version": "2.0.0",
+  "description": "书签式网址导航站：搜索、分组、卡片网格，便签即数据",
+  "author": "MemoPad",
+  "icon": "🧭",
+  "main": "ui.js",
+  "server": "server.js",
+  "permissions": [
+    "notes",
+    "types"
+  ]
+}

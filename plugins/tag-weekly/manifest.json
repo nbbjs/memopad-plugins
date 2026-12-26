@@ -1,0 +1,50 @@
+{
+  "id": "tag-weekly",
+  "name": "标签周报",
+  "version": "0.1.1",
+  "description": "按标签统计最近一周的便签，一键生成一条「周报」便签；顺手演示 ctx.tags 与 ctx.batch 怎么用。",
+  "author": "MemoPad",
+  "main": "ui.js",
+  "server": "server.js",
+  "permissions": [
+    "notes",
+    "storage",
+    "time"
+  ],
+  "httpAllowlist": [],
+  "settings": [
+    {
+      "key": "weekday",
+      "label": "自动生成时间",
+      "type": "select",
+      "default": "1",
+      "options": [
+        {
+          "value": "1",
+          "label": "每周一 09:00"
+        },
+        {
+          "value": "5",
+          "label": "每周五 18:00"
+        },
+        {
+          "value": "off",
+          "label": "不自动生成"
+        }
+      ],
+      "hint": "用标准 cron 表达式，示例插件演示 expr 写法"
+    },
+    {
+      "key": "topN",
+      "label": "统计前几名标签",
+      "type": "number",
+      "default": 5
+    },
+    {
+      "key": "notify",
+      "label": "生成后写一条日志",
+      "type": "boolean",
+      "default": true
+    }
+  ]
+}

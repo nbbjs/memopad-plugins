@@ -1,0 +1,11 @@
+{
+  "id": "mi-note-import",
+  "name": "小米笔记导入",
+  "version": "0.2.0",
+  "description": "用小米云（i.mi.com）的 Cookie 拉取云端便签并导入 MemoPad。支持标题、富文本、任务清单、分割线，以及正文图片（下载后存为便签附件）。",
+  "author": "MemoPad",
+  "main": "ui.js",
+  "server": "server.js",
+  "permissions": ["http", "storage", "notes", "files"],
+  "httpAllowlist": ["https://i.mi.com/", "https://s010.i.mi.com/"]
+}

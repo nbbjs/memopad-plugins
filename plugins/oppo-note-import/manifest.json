@@ -1,0 +1,9 @@
+{
+  "id": "oppo-note-import",
+  "name": "OPPO 便签导入",
+  "version": "0.1.0",
+  "description": "导入 OPPO/一加/realme 云便签。云端内容是端到端加密的，只能先在网页里用脚本把渲染后的文字抠出来，再粘进来导入。",
+  "author": "MemoPad",
+  "main": "ui.js",
+  "permissions": ["notes", "storage"]
+}

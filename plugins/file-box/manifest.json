@@ -1,0 +1,16 @@
+{
+  "id": "file-box",
+  "name": "文件柜",
+  "version": "1.0.3",
+  "description": "把文件存进 MemoPad（不占便签正文），支持上传、预览、删除、容量统计，并按关键词找相关便签",
+  "author": "MemoPad",
+  "icon": "🗂",
+  "main": "ui.js",
+  "server": "server.js",
+  "permissions": [
+    "files",
+    "storage",
+    "notes",
+    "search"
+  ]
+}

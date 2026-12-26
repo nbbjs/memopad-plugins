@@ -1,0 +1,11 @@
+{
+  "id": "md-import",
+  "name": "Markdown 导入",
+  "version": "1.0.2",
+  "description": "把 .md 文件（含 Obsidian / Typora / Joplin 导出的）批量导成便签。纯前端、零网络：文件不离开你的浏览器。支持 frontmatter、标题、列表、任务清单、代码块、引用、链接与图片。",
+  "author": "MemoPad",
+  "main": "ui.js",
+  "permissions": [
+    "notes"
+  ]
+}

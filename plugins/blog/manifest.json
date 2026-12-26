@@ -1,0 +1,16 @@
+{
+  "id": "blog",
+  "name": "微型博客",
+  "version": "1.0.2",
+  "description": "把标记为「文章」的便签发布成一个只读博客站点，自带首页、文章页和 RSS",
+  "author": "MemoPad",
+  "icon": "📰",
+  "main": "ui.js",
+  "server": "server.js",
+  "public": true,
+  "permissions": [
+    "notes",
+    "routes",
+    "types"
+  ]
+}

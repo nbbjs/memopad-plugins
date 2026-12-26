@@ -1,0 +1,14 @@
+{
+  "id": "note-vault",
+  "name": "便签加密",
+  "version": "0.2.5",
+  "description": "给便签上一把锁：标题和正文一起加密成密文，密码不进数据库。忘密码可用一次性恢复码打开。",
+  "author": "MemoPad",
+  "main": "ui.js",
+  "server": "server.js",
+  "permissions": [
+    "notes",
+    "storage"
+  ],
+  "httpAllowlist": []
+}

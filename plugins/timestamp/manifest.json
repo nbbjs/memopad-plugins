@@ -1,0 +1,11 @@
+{
+  "id": "timestamp",
+  "name": "时间戳",
+  "version": "0.1.0",
+  "description": "插入当前日期/时间，服务端计算，带时区支持，并记住上次用的格式。",
+  "author": "MemoPad",
+  "main": "ui.js",
+  "server": "server.js",
+  "permissions": ["editor", "storage", "time"],
+  "httpAllowlist": []
+}

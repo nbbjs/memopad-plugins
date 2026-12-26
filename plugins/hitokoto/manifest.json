@@ -1,0 +1,11 @@
+{
+  "id": "hitokoto",
+  "name": "一言",
+  "version": "0.1.0",
+  "description": "从一言接口取一句话插进便签。演示插件的网络能力与白名单机制。",
+  "author": "MemoPad",
+  "main": "ui.js",
+  "server": "server.js",
+  "permissions": ["editor", "http"],
+  "httpAllowlist": ["https://v1.hitokoto.cn"]
+}
